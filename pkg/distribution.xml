@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>Snowfall</title>
+    <welcome file="welcome.html" mime-type="text/html"/>
+    <conclusion file="conclusion.html" mime-type="text/html"/>
+    <background file="background.png" mime-type="image/png" alignment="bottomleft" scaling="tofit"/>
+    <background-darkAqua file="background.png" mime-type="image/png" alignment="bottomleft" scaling="tofit"/>
+    <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+    <domains enable_localSystem="true"/>
+    <volume-check>
+        <allowed-os-versions>
+            <os-version min="14.0"/>
+        </allowed-os-versions>
+    </volume-check>
+    <choices-outline>
+        <line choice="default">
+            <line choice="app.snowfall.desktop.pkg"/>
+        </line>
+    </choices-outline>
+    <choice id="default"/>
+    <choice id="app.snowfall.desktop.pkg" visible="false">
+        <pkg-ref id="app.snowfall.desktop.pkg"/>
+    </choice>
+    <pkg-ref id="app.snowfall.desktop.pkg" version="1.0" onConclusion="none">Snowfall-component.pkg</pkg-ref>
+</installer-gui-script>

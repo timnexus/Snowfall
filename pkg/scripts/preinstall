@@ -1,0 +1,4 @@
+#!/bin/bash
+# Quit a running copy so the new version can replace it.
+/usr/bin/pkill -x Snowfall >/dev/null 2>&1 || true
+exit 0

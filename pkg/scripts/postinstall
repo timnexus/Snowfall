@@ -1,0 +1,8 @@
+#!/bin/bash
+# Open Snowfall for the person who is logged in.
+CONSOLE_USER=$(/usr/bin/stat -f%Su /dev/console)
+if [ -n "$CONSOLE_USER" ] && [ "$CONSOLE_USER" != "root" ] && [ "$CONSOLE_USER" != "loginwindow" ]; then
+  USER_ID=$(/usr/bin/id -u "$CONSOLE_USER")
+  /bin/launchctl asuser "$USER_ID" /usr/bin/sudo -u "$CONSOLE_USER" /usr/bin/open "/Applications/Snowfall.app" || true
+fi
+exit 0
