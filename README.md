@@ -2,17 +2,19 @@
 
 # Snowfall
 
+**For Mac only** (macOS 14 Sonoma or newer). There is no Windows, Linux, iPhone or iPad version.
+
 Snow for your Mac desktop. It falls behind your windows, piles up on top of them, and slides off when you
 drag or shake them. A little snowplow clears the snowbank at the bottom of the screen, and you can build
 snowmen with the mouse.
 
-![A snowman on the snowbank with the snowplow coming](docs/preview.png)
+![Snowfall on a MacBook: snow on the windows, a snowman on a window and one on the snowbank, and the snowplow at work](docs/preview.jpg)
 
-*Drawn by the app's own renderer over a plain stand-in background.*
+*An illustrated desktop. The snow, snowmen and snowplow are drawn by the app itself.*
 
 ## Requirements
 
-- macOS 14 Sonoma or newer
+- A Mac with macOS 14 Sonoma or newer
 - Apple silicon or Intel (the app is universal)
 - No special permissions. Snowfall doesn't ask for Screen Recording or Accessibility access.
 
@@ -103,3 +105,7 @@ This creates `dist/Snowfall.app` and `dist/Snowfall Installer.pkg`.
 - More than one display, Open at login, pausing behind full-screen apps, and a real Low Power Mode switch
   have not been tested yet.
 - There are no automated unit tests. Features were checked with scripted scenes and rendered snapshots.
+
+## License
+
+[MIT](LICENSE)
